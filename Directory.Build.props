@@ -1,0 +1,10 @@
+﻿<Project>
+  <!-- Lab-wide build rules: keep the code warning-free so real problems stand out. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LangVersion>12.0</LangVersion>
+  </PropertyGroup>
+</Project>

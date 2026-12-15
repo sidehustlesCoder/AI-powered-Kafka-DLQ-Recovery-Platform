@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="ModelContextProtocol" Version="2.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KafkaLab.Domain\KafkaLab.Domain.csproj" />
+    <ProjectReference Include="..\KafkaLab.Infrastructure\KafkaLab.Infrastructure.csproj" />
+    <ProjectReference Include="..\KafkaLab.Shared\KafkaLab.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
